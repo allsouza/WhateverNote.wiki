@@ -1,5 +1,7 @@
 # Schema
 
+***
+
 ### Users
 
 |      column     | data type |    restrictions    |
@@ -13,6 +15,9 @@
 | user_icon       | string    |                    |
 | timestamps      |           | null:false         |
 
+
+***
+
 ### Notes
 
 | column     | data type | restrictions |
@@ -23,6 +28,9 @@
 | body       | text      |              |
 | timestamps |           | null: false  |
 
+
+***
+
 ### Notebooks
 
 | column     | data type | restrictions |
@@ -32,6 +40,9 @@
 | name       | string    | null: false  |
 | timestamps |           | null: false  |
 
+
+***
+
 ### Notebook Users join table
 
 | column      | data type | restrictions |
@@ -40,7 +51,11 @@
 | notebook_id | integer   | null: false  |
 | note_id     | integer   | null: false  |
 | timestamps  |           | null: false  |
+
 _Uniqueness constraint for note-notebook_
+
+
+***
 
 ### Tags
 
@@ -51,6 +66,9 @@ _Uniqueness constraint for note-notebook_
 | name       | string    | null: false  |
 | timestamps |           | null: false  |
 
+
+***
+
 ### Tags Notes join table
 
 | column     | data type | restrictions |
@@ -59,5 +77,5 @@ _Uniqueness constraint for note-notebook_
 | tag_id     | integer   | null: false  |
 | note_id    | integer   | null: false  |
 | timestamps |           | null: false  |
-_Uniqueness constraint for tag-note_
 
+_Uniqueness constraint for tag-note_
