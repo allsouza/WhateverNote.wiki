@@ -35,6 +35,8 @@ WhateverNote, an Evernote clone, is an application that allows the user to save 
 ### 7. Production ReadMe 
 1/2 day - 10/02/20
 
+***
+
 ## Extra/Tentative MVPs
 
 ### Autosave
