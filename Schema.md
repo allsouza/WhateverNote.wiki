@@ -79,3 +79,8 @@ _Uniqueness constraint for note-notebook_
 | timestamps |           | null: false  |
 
 _Uniqueness constraint for tag-note_
+
+
+***
+
+Index on all foreign keys
