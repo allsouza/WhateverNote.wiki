@@ -39,27 +39,26 @@
         authorId: 1,
         name: "Other"
       }
-
     }
     tags: {
-    1: {
-      id: 1,
-      authorId: 1,
-      name: "learning",
-      noteIds: [2]
-    },
-    2: {
-      id: 2,
-      authorId: 1,
-      name: "list",
-      noteIds: [2,3]
-    },
-    3: {
-      id: 3,
-      authorId: 1,
-      name: "important",
-      noteIds: [3]
-    }
+      1: {
+        id: 1,
+        authorId: 1,
+        name: "learning",
+        noteIds: [2]
+      },
+      2: {
+        id: 2,
+        authorId: 1,
+        name: "list",
+        noteIds: [2,3]
+      },
+      3: {
+        id: 3,
+        authorId: 1,
+        name: "important",
+        noteIds: [3]
+      }
     }
     users: {
       1: {
