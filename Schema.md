@@ -4,83 +4,65 @@
 
 ### Users
 
-|      column     | data type |    restrictions    |
-|-----------------|-----------|--------------------|
-| id              | integer   | primary key        |
-| email           | string    | null:false, unique |
-| session_token   | string    | null:false, unique |
-| password_digest | string    | null: false        |
-| first_name      | string    | null: false        |
-| last_name       | string    | null: false        |
-| user_icon       | string    |                    |
-| timestamps      |           | null:false         |
+|      column     | data type |    restrictions    | index |
+|-----------------|-----------|--------------------|-------|
+| id              | integer   | primary key        |   Y   |
+| email           | string    | null:false, unique |   Y   |
+| session_token   | string    | null:false, unique |   Y   |
+| password_digest | string    | null: false        |   Y   |
+| first_name      | string    | null: false        |   Y   |
+| last_name       | string    | null: false        |   N   |
+| user_icon       | string    |                    |   N   |
+| timestamps      |           | null:false         |   N   |
 
 
 ***
 
 ### Notes
 
-| column     | data type | restrictions |
-|------------|-----------|--------------|
-| id         | integer   | primary key  |
-| author_id  | integer   | null: false  |
-| title      | string    | null: false  |
-| body       | text      |              |
-| timestamps |           | null: false  |
+| column      | data type | restrictions | index |
+|-------------|-----------|--------------|-------|
+| id          | integer   | primary key  |   Y   |
+| author_id   | integer   | null: false  |   Y   |
+| notebook_id | integer   | null: false  |   Y   |
+| title       | string    | null: false  |   Y   |
+| body        | text      |              |   N   |
+| timestamps  |           | null: false  |   N   |
 
 
 ***
 
 ### Notebooks
 
-| column     | data type | restrictions |
-|------------|-----------|--------------|
-| id         | integer   | primary key  |
-| author_id  | integer   | null: false  |
-| name       | string    | null: false  |
-| timestamps |           | null: false  |
-
-
-***
-
-### Notebook Users join table
-
-| column      | data type | restrictions |
-|-------------|-----------|--------------|
-| id          | integer   | primary key  |
-| notebook_id | integer   | null: false  |
-| note_id     | integer   | null: false  |
-| timestamps  |           | null: false  |
-
-_Uniqueness constraint for note-notebook_
+| column     | data type | restrictions | index |
+|------------|-----------|--------------|-------|
+| id         | integer   | primary key  |   Y   |
+| author_id  | integer   | null: false  |   Y   |
+| name       | string    | null: false  |   Y   |
+| timestamps |           | null: false  |   N   |
 
 
 ***
 
 ### Tags
 
-| column     | data type | restrictions |
-|------------|-----------|--------------|
-| id         | integer   | primary key  |
-| author_id  | integer   | null: false  |
-| name       | string    | null: false  |
-| timestamps |           | null: false  |
+| column     | data type | restrictions | index |
+|------------|-----------|--------------|-------|
+| id         | integer   | primary key  |   Y   |
+| author_id  | integer   | null: false  |   Y   |
+| name       | string    | null: false  |   Y   |
+| timestamps |           | null: false  |   N   |
 
 
 ***
 
 ### Tags Notes join table
 
-| column     | data type | restrictions |
-|------------|-----------|--------------|
-| id         | integer   | primary key  |
-| tag_id     | integer   | null: false  |
-| note_id    | integer   | null: false  |
-| timestamps |           | null: false  |
+| column     | data type | restrictions | index |
+|------------|-----------|--------------|-------|
+| id         | integer   | primary key  |   Y   |
+| tag_id     | integer   | null: false  |   Y   |
+| note_id    | integer   | null: false  |   Y   |
+| timestamps |           | null: false  |   N   |
 
 _Uniqueness constraint for tag-note_
-
-
-***
-
-Index on all foreign keys
