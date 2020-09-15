@@ -27,7 +27,7 @@
         notebookId: 2,
         tagIds: [2,3]
       }
-    }
+    },
     notebooks: {
       1: {
         id: 1,
@@ -41,7 +41,7 @@
         name: "Other",
         noteIds: [3]
       }
-    }
+    },
     tags: {
       1: {
         id: 1,
@@ -61,7 +61,7 @@
         name: "important",
         noteIds: [3]
       }
-    }
+    },
     users: {
       1: {
         id: 1,
