@@ -5,25 +5,25 @@
     notes: {
       1: {
         id: 1,
-        authorId: 1,
         title: "My first note",
         body: "This is my very first note! :)",
+        authorId: 1,
         notebookId: 1,
         tagIds: []
       },
       2: {
         id: 2,
-        authorId: 1,
         title: "Things I learned",
         body: "Ruby, Rails, JavaScript, React, Redux",
+        authorId: 1,
         notebookId: 1,
         tagIds: [1,2]
       },
       3: {
         id: 3,
-        authorId: 1,
         title: "Random todos",
         body: "1-Wash the car, 2-Do groceries",
+        authorId: 1,
         notebookId: 2,
         tagIds: [2,3]
       }
@@ -32,12 +32,14 @@
       1: {
         id: 1,
         authorId: 1,
-        name: "Bootcamp"
+        name: "Bootcamp",
+        noteIds: [1,2]
       },
       2: {
         id: 2,
         authorId: 1,
-        name: "Other"
+        name: "Other",
+        noteIds: [3]
       }
     }
     tags: {
