@@ -50,6 +50,9 @@ WhateverNote, an Evernote clone, is an application that allows the user to save 
 
 ## Extra/Tentative MVPs
 
+### User Profile
+* Users will be able to view their profile and edit information such as first and last name and icon.
+
 ### Autosave
 * Notes save automatically as the user types input
 
