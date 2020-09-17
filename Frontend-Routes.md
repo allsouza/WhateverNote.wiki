@@ -31,5 +31,8 @@
      * `NoteEditForm`
 * `notes/:id`
   * `NoteEditForm` takes over Nav-Bar as the only component in screen
+* `tags/:id`
+  * `NotesIndex`
+     * `NoteEditForm`
 
-Tags, new/edit Notebooks are modals.
+Tags index, new/edit Notebooks are modals.
