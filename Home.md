@@ -4,3 +4,4 @@ Welcome to the WhateverNote wiki!
 * [Schema](https://github.com/allsouza/WhateverNote/wiki/Schema)
 * [Sample State](https://github.com/allsouza/WhateverNote/wiki/Sample-State)
 * [Backend Routes](https://github.com/allsouza/WhateverNote/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/allsouza/WhateverNote/wiki/Frontend-Routes)
