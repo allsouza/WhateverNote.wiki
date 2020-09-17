@@ -13,26 +13,34 @@
   * `LoginForm`
 * `/signup`
   * `SignUpForm`
-* `/index`
+* `/notes`
   * `NotesIndex`
      * `NotesIndexItem`
   * `NoteEditForm` for the first note
-* `/index/:noteId`
+* `/notes/:id`
   * `NotesIndex`
+    * `NotesIndexItem`
   * `NoteEditForm`
 * `/notebooks/index`
   * `NotebookIndex`
     * `NotebookIndexItem`
        * `NotebookNotes`
           * `NotebookNotesItem`
-* `/notebooks/:id`
+* `/notebooks/:id/notes`
   * `NotesIndex`
      * `NotesIndexItem`
-     * `NoteEditForm`
-* `notes/:id`
-  * `NoteEditForm` takes over Nav-Bar as the only component in screen
-* `tags/:id`
+  * `NoteEditForm` for the first note
+* `/notebooks/:id/notes/:id`
   * `NotesIndex`
-     * `NoteEditForm`
+     * `NotesIndexItem`
+  * `NoteEditForm`
+* `/tags/:id/notes`
+  * `NotesIndex`
+     * `NotesIndexItem`
+  * `NoteEditForm` for the first note
+* `/tags/:id/notes/:id`
+  * `NotesIndex`
+     * `NotesIndexItem`
+  * `NoteEditForm`
 
 Tags index, new/edit Notebooks are modals.
