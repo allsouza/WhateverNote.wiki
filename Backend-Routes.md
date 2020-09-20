@@ -25,6 +25,8 @@
   * updates a note
 * `DELETE` `/api/notes/:id`
   * destroys a note
+* `POST` `/api/notes/:id/tags`
+  * creates a tag from within a note, and adds to the joins table
 * `DELETE` `/api/notes/:note_id/tags/:id`
   * removes the note/tag association from the joins table
 
@@ -50,8 +52,6 @@
   * gets a tag and all notes for the given tag using `has_many :notes` association
 * `POST` `/api/tags`
   * creates a new tag
-* `POST` `/api/notes/:id/tags`
-  * creates a tag from within a note, and adds to the joins table
 * `PATCH` `/api/tags/:id`
   * updates a tag
 * `DELETE` `/api/tags/:id`
