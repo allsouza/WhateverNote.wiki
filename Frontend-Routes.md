@@ -2,45 +2,44 @@
 
 ## Components
 * `Root`
+  * `Auth`
+    * `NavBar`
+    * `routed component`
   * `App`
-    * `Nav-Bar`
+    * `SideBar`
     * `routed components`
 
 ## Routes
 * `/`
+  * `NavBar`
   * `Splash`
 * `/login`
-  * `LoginForm`
+  * `Auth`
+    * `LoginForm`
 * `/signup`
-  * `SignUpForm`
-* `/notes`
+  * `Auth`
+    * `SignUpForm`
+* `/app`
+  * `SideBar`
+    * `TagsDrawer`
+      * `TagIndexItem`
+      * `TagForm` modal
+  * `routed components`
+* `/app/notes`
   * `NotesIndex`
      * `NotesIndexItem`
   * `NoteEditForm` for the first note
-* `/notes/:id`
-  * `NotesIndex`
-    * `NotesIndexItem`
-  * `NoteEditForm`
-* `/notebooks/index`
+* `/app/notebooks/index`
   * `NotebookIndex`
     * `NotebookIndexItem`
        * `NotebookNotes`
           * `NotebookNotesItem`
-* `/notebooks/:id/notes`
+  * `NotebookForm` modal
+* `/app/notebooks/:id/notes`
   * `NotesIndex`
      * `NotesIndexItem`
   * `NoteEditForm` for the first note
-* `/notebooks/:id/notes/:id`
-  * `NotesIndex`
-     * `NotesIndexItem`
-  * `NoteEditForm`
-* `/tags/:id/notes`
+* `/app/tags/:id/notes`
   * `NotesIndex`
      * `NotesIndexItem`
   * `NoteEditForm` for the first note
-* `/tags/:id/notes/:id`
-  * `NotesIndex`
-     * `NotesIndexItem`
-  * `NoteEditForm`
-
-Tags index, new/edit Notebooks are modals.
