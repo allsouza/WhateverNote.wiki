@@ -7,6 +7,7 @@
         id: 1,
         title: "My first note",
         body: "This is my very first note! :)",
+        lastEdit: "Sept 10, 2:44:23 pm",
         authorId: 1,
         notebookId: 1,
         tagIds: []
@@ -15,6 +16,7 @@
         id: 2,
         title: "Things I learned",
         body: "Ruby, Rails, JavaScript, React, Redux",
+        lastEdit: "Sept 1, 5:44:23 am",
         authorId: 1,
         notebookId: 1,
         tagIds: [1,2]
@@ -23,6 +25,7 @@
         id: 3,
         title: "Random todos",
         body: "1-Wash the car, 2-Do groceries",
+        lastEdit: "Sept 20, 10:24:30 am",
         authorId: 1,
         notebookId: 2,
         tagIds: [2,3]
@@ -33,12 +36,14 @@
         id: 1,
         authorId: 1,
         name: "Bootcamp",
+        lastEdit: "Sept 10, 2:44:23 pm",
         noteIds: [1,2]
       },
       2: {
         id: 2,
         authorId: 1,
         name: "Other",
+        lastEdit: "Sept 20, 10:24:30 am",
         noteIds: [3]
       }
     },
@@ -75,8 +80,8 @@
   ui: {
     loading: true/false,
     modal: {
-      login/sign-up: true/false,
-      createNotebook: true/false
+      active: "login"
+      inactive: ["sign up", "create notebook", "tags"]
     }
   },
   errors: {
