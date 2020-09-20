@@ -25,7 +25,7 @@
   * updates a note
 * `DELETE` `/api/notes/:id`
   * destroys a note
-* `DELETE` `/api/notes/:note_id/tags/:id
+* `DELETE` `/api/notes/:note_id/tags/:id`
   * removes the note/tag association from the joins table
 
 ### `notebooks`
